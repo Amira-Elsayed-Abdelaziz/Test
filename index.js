@@ -1,33 +1,18 @@
-import {retrieveSimilarDocs} from "./retrieveSimilarDocs.js"
-import {getRagPrompt, combineDocuments} from "./utils.js"
-import {ANSWERING_MODEL} from "./constants.js"
-import {openai} from "./config.js"
+import { GoogleGenAI } from '@google/genai';
 
-const query = "In 1843, what was the key milestone in computing?"
+const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
-async function main(query){
-  //retrieve docs that contain content relevant to the query
-  const retrievedDocs = await retrieveSimilarDocs(query)
-  console.log(retrievedDocs)
+const content = [
+  "This text will be converted to an embedding.",
+];
 
-  //create a prompt including context docs to send to the model
+async function main() {
+  const response = await ai.models.embedContent({
+    model: 'gemini-embedding-001',
+    contents: content,
+  });
 
-  // const contextString = combineDocuments(retrievedDocs);
-
-  //create a prompt including context docs to send to the model
-  // const prompt = getRagPrompt(contextString, query)
-
-  // console.log(`Prompt: ${prompt}`)
-
-  // //send prompt to model to generate response
-  // const response = await openai.responses.create({
-  //   model: ANSWERING_MODEL,
-  //   input: query
-  // });
-
-  // console.log(response.output_text);
-
-
+  console.log(response.embeddings);
 }
 
-main(query)
+main();
