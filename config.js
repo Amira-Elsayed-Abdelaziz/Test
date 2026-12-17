@@ -1,15 +1,13 @@
-import OpenAI from 'openai';
+import { GoogleGenAI } from '@google/genai';
 import { createClient } from '@supabase/supabase-js'
 
 
 /** Ensure the OpenAI API key is available and correctly configured */
-if (!process.env.OPENAI_API_KEY) {
-    throw new Error("OpenAI API key is missing or invalid.");
+if (!process.env.GEMINI_API_KEY) {
+    throw new Error("GEMINI API key is missing or invalid.");
 }
 
-export const openai = new OpenAI({
-  apiKey: process.env.OPENAI_API_KEY,
-})
+export const ai =new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
 /** Supabase config */
 const supabasePrivateKey = process.env.SUPABASE_SERVICE_ROLE_KEY;

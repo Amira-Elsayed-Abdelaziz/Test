@@ -1,13 +1,14 @@
-import {openai, supabase} from "./config.js"
-import {EMBEDDING_MODEL_NAME} from "./constants.js"
+import { ai } from "./config.js"
+import { supabase } from "./config.js"
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
 // --- Configuration ---
 const SOURCE_DOCUMENTS_DIR = 'docs';
+const EMBEDDING_MODEL_NAME = 'gemini-embedding-001';
 const SUPABASE_TABLE_NAME = 'documents'; // Table created in Supabase
-const CLEAR_SUPABASE_TABLE_CONTENTS = true;
+const CLEAR_SUPABASE_TABLE_CONTENTS = false;
 
 // Get __dirname equivalent in ES modules
 const __filename = fileURLToPath(import.meta.url);
@@ -43,7 +44,7 @@ export async function ingestDocuments() {
     }
     console.log(`Found ${files.length} files to process.`);
 
-    if (CLEAR_SUPABASE_TABLE_CONTENTS){
+    if (CLEAR_SUPABASE_TABLE_CONTENTS) {
 
       console.log(
         `Clearing existing documents from table '${SUPABASE_TABLE_NAME}'...`
@@ -70,26 +71,33 @@ export async function ingestDocuments() {
       const fileContent = fs.readFileSync(filePath, 'utf-8');
       console.log(` - Read ${fileContent.length} characters.`);
 
-      
+
       try {
-          const embeddings = await openai.embeddings.create({
-            model: EMBEDDING_MODEL_NAME,
-            input: fileContent,
-          });
-          // *** Add metadata with source filename ***
-          allDocumentsToInsert.push({
-            content: fileContent,
-            embedding: embeddings.data[0].embedding,
-            metadata: { source: filename }, // Store filename here
-          });
-          console.log(`- Embedded content from ${filename}`);
-        } catch (embedError) {
-          console.error(
-            `   - Failed to embed content from ${filename}: ${embedError.message}. Skipping chunk.`
-          );
-        }
-     }
-    
+        // const embeddings = await ai.embeddings.create({
+        //   model: EMBEDDING_MODEL_NAME,
+        //   input: fileContent,
+        // });
+        const embeddings = await ai.models.embedContent({
+          model: 'gemini-embedding-001',
+          contents: fileContent,
+          config: {
+            outputDimensionality: 1536, // Optional: 128 to 3072
+          }
+        });
+        // *** Add metadata with source filename ***
+        allDocumentsToInsert.push({
+          content: fileContent,
+          embedding: embeddings.embeddings[0].values, // <-- Changed from embeddings.data[0].embedding
+          metadata: { source: filename }, // Store filename here
+        });
+        console.log(`- Embedded content from ${filename}`);
+      } catch (embedError) {
+        console.error(
+          `   - Failed to embed content from ${filename}: ${embedError.message}. Skipping chunk.`
+        );
+      }
+    }
+
     if (allDocumentsToInsert.length === 0) {
       console.log(
         'No documents were successfully embedded across all files. Aborting upload.'
@@ -98,26 +106,26 @@ export async function ingestDocuments() {
     }
 
     console.log(
-      `Total documents successfully prepared for insertion: ${allDocumentsToInsert.length}\n\n${JSON.stringify(allDocumentsToInsert, null,2)}`
+      `Total documents successfully prepared for insertion: ${allDocumentsToInsert.length}\n\n${JSON.stringify(allDocumentsToInsert, null, 2)}`
     );
 
 
     // 5. Store all collected documents in Supabase
-    // console.log(
-    //   `Uploading ${allDocumentsToInsert.length} documents to Supabase table '${SUPABASE_TABLE_NAME}'...`
-    // );
-    // const { error: insertError } = await supabase
-    //   .from(SUPABASE_TABLE_NAME)
-    //   .insert(allDocumentsToInsert); // Insert all collected documents
+    console.log(
+      `Uploading ${allDocumentsToInsert.length} documents to Supabase table '${SUPABASE_TABLE_NAME}'...`
+    );
+    const { error: insertError } = await supabase
+      .from(SUPABASE_TABLE_NAME)
+      .insert(allDocumentsToInsert); // Insert all collected documents
 
-    // if (insertError) {
-    //   console.error('Error inserting documents into Supabase:', insertError);
-    //   throw new Error(`Supabase insert failed: ${insertError.message}`);
-    // } else {
-    //   console.log(
-    //     `Successfully inserted ${allDocumentsToInsert.length} documents into Supabase.`
-    //   );
-    // }
+    if (insertError) {
+      console.error('Error inserting documents into Supabase:', insertError);
+      throw new Error(`Supabase insert failed: ${insertError.message}`);
+    } else {
+      console.log(
+        `Successfully inserted ${allDocumentsToInsert.length} documents into Supabase.`
+      );
+    }
 
     console.log('--- Ingestion Complete! ---');
   } catch (error) {
