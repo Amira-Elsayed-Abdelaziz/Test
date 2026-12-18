@@ -1,12 +1,12 @@
-import { ai } from "./config.js"
-import { supabase } from "./config.js"
+import {ai, supabase} from "./config.js"
+import {EMBEDDING_MODEL_NAME, CHUNK_OVERLAP, CHUNK_SIZE} from "./constants.js"
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import {simpleTextSplitter} from "./utils.js"
 
 // --- Configuration ---
 const SOURCE_DOCUMENTS_DIR = 'docs';
-const EMBEDDING_MODEL_NAME = 'gemini-embedding-001';
 const SUPABASE_TABLE_NAME = 'documents'; // Table created in Supabase
 const CLEAR_SUPABASE_TABLE_CONTENTS = false;
 
@@ -44,7 +44,7 @@ export async function ingestDocuments() {
     }
     console.log(`Found ${files.length} files to process.`);
 
-    if (CLEAR_SUPABASE_TABLE_CONTENTS) {
+    if (CLEAR_SUPABASE_TABLE_CONTENTS){
 
       console.log(
         `Clearing existing documents from table '${SUPABASE_TABLE_NAME}'...`
@@ -63,41 +63,62 @@ export async function ingestDocuments() {
     }
 
     // *** Process each file ***
+    let totalChunks = 0;
+
     for (const filename of files) {
       const filePath = path.join(docsDirPath, filename);
       console.log(`Processing file: ${filename}...`);
 
-      // 2. Read File Content
+      // Read File Content
       const fileContent = fs.readFileSync(filePath, 'utf-8');
       console.log(` - Read ${fileContent.length} characters.`);
 
 
-      try {
-        // const embeddings = await ai.embeddings.create({
-        //   model: EMBEDDING_MODEL_NAME,
-        //   input: fileContent,
-        // });
-        const embeddings = await ai.models.embedContent({
-          model: 'gemini-embedding-001',
-          contents: fileContent,
-          config: {
-            outputDimensionality: 1536, // Optional: 128 to 3072
-          }
-        });
-        // *** Add metadata with source filename ***
-        allDocumentsToInsert.push({
-          content: fileContent,
-          embedding: embeddings.embeddings[0].values, // <-- Changed from embeddings.data[0].embedding
-          metadata: { source: filename }, // Store filename here
-        });
-        console.log(`- Embedded content from ${filename}`);
-      } catch (embedError) {
-        console.error(
-          `   - Failed to embed content from ${filename}: ${embedError.message}. Skipping chunk.`
-        );
-      }
-    }
+      // split the large text into chunks
+      const chunks = simpleTextSplitter(fileContent, CHUNK_SIZE, CHUNK_OVERLAP);
 
+
+      if (chunks.length === 0) {
+        console.log(` - No chunks generated for this file.`);
+        continue; // Skip to next file
+      }
+
+      /**
+       * Embed each chunk 
+       */
+      console.log(`Embedding ${chunks.length} chunks of text`)
+        let fileChunkCount = 0;
+      for (const chunk of chunks) {
+        fileChunkCount++;
+        totalChunks++;
+        try {
+          const response = await ai.models.embedContent({
+            model: EMBEDDING_MODEL_NAME, // Uses 'gemini-embedding-2' from constants.js
+            contents: chunk,             // Embeds the individual chunk, not the whole file
+            config: {
+              outputDimensionality: 1536, // Keep only if your Supabase table is vector(1536); remove for 3072
+            }
+          });
+
+          // Extract vector using @google/genai syntax: embeddings[0].values
+          allDocumentsToInsert.push({
+            content: chunk,
+            embedding: response.embeddings[0].values,
+            metadata: { source: filename },
+          });
+          console.log(`- Embedded chunk ${fileChunkCount} content from ${filename}`);
+        } catch (embedError) {
+          console.error(
+            `   - Failed to embed content from ${filename}: ${embedError.message}. Skipping chunk.`
+          );
+        }
+      }
+      
+     }
+
+    console.log(`Total chunks generated across all files: ${totalChunks}`);
+
+    
     if (allDocumentsToInsert.length === 0) {
       console.log(
         'No documents were successfully embedded across all files. Aborting upload.'
@@ -106,7 +127,7 @@ export async function ingestDocuments() {
     }
 
     console.log(
-      `Total documents successfully prepared for insertion: ${allDocumentsToInsert.length}\n\n${JSON.stringify(allDocumentsToInsert, null, 2)}`
+      `Total documents successfully prepared for insertion: ${allDocumentsToInsert.length}\n\n`
     );
 
 

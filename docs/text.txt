@@ -1,64 +1,49 @@
-SECTION 1 — APOLLO 11 (1969): FIRST MOON LANDING
-Apollo 11 was the spaceflight that first landed humans on the Moon. Launched by a Saturn V rocket on 16 July 1969, the mission carried three astronauts: Neil A. Armstrong (commander), Edwin E. “Buzz” Aldrin (lunar module pilot), and Michael Collins (command module pilot). On 20 July 1969, the lunar module Eagle separated from the command module Columbia and descended to Mare Tranquillitatis (the Sea of Tranquility). Armstrong then reported, “The Eagle has landed.”
-Armstrong became the first human to step onto the lunar surface at 02:56 UTC on 21 July 1969, followed by Aldrin about 19 minutes later. They deployed experiments, collected 21.6 kilograms of rock and soil, and planted the U.S. flag. Collins remained in lunar orbit, maintaining systems and awaiting their return.
-After roughly 21 hours on the lunar surface, Eagle lifted off and rejoined Columbia. The crew returned to Earth and splashed down in the Pacific Ocean on 24 July 1969. The mission demonstrated the feasibility of crewed lunar exploration, achieved a key objective of the 1961 U.S. commitment “before this decade is out,” and inspired generations of scientists and engineers.
-
----
-SECTION 2 — MAGNA CARTA (1215): A CHARTER OF LIMITS
-In June 1215, English barons compelled King John to accept Magna Carta (“Great Charter”) at Runnymede. The charter sought to limit royal power and secure certain legal protections. While many clauses dealt with feudal and tax disputes, several ideas became enduring principles.
-Key ideas widely remembered today include: (1) the ruler is subject to the law; (2) no free person may be deprived of liberty or property without due process; and (3) certain taxes require “common counsel,” a seed of later parliamentary consent. Though annulled and reissued multiple times in the 13th century, select clauses were confirmed in later centuries and became symbols of constitutional government.
-
----
-SECTION 3 — THE BLACK DEATH (1347–1351): A PANDEMIC TRANSFORMED EUROPE
-The Black Death was an outbreak of bubonic and pneumonic plague that reached Europe in 1347 and persisted in waves through the mid‑14th century. Carried by fleas on rodents and accelerated by trade routes, the disease killed an estimated 25–50 million people in Europe—between a third and a half of the population.
-Consequences included severe labor shortages, rising wages for surviving workers, stresses on feudal obligations, and social unrest. Religious and cultural responses varied: some groups sought penitence and reform; others scapegoated minorities. Over the longer term, the demographic shock altered economic structures and contributed to changes in land use, urban life, and public health practices.
-
----
-SECTION 4 — THE SEVEN WONDERS OF THE ANCIENT WORLD
-The traditional list of ancient wonders—compiled by Hellenistic writers—includes:
-1) Great Pyramid of Giza (Egypt): The only wonder still largely intact; built as a tomb for Pharaoh Khufu (c. 26th century BCE).
-2) Hanging Gardens of Babylon (Mesopotamia): Legendary terraced gardens; existence and location remain debated by scholars.
-3) Statue of Zeus at Olympia (Greece): A monumental chryselephantine statue by Phidias, destroyed in late antiquity.
-4) Temple of Artemis at Ephesus (Anatolia): A grand temple rebuilt several times; its final version was burned in 356 BCE and later destroyed.
-5) Mausoleum at Halicarnassus (Anatolia): The ornate tomb of Mausolus; damaged by earthquakes and dismantled over centuries.
-6) Colossus of Rhodes (Greece): A giant bronze statue toppled by an earthquake in 226 BCE.
-7) Lighthouse of Alexandria (Egypt): A tall guiding beacon on the island of Pharos; damaged by earthquakes and gone by the Middle Ages.
-The list reflects Hellenistic tastes and travel, focusing on the eastern Mediterranean. Other civilizations had their own masterpieces not included in this canon.
-
----
-SECTION 5 — BASICS OF PHOTOSYNTHESIS
-Photosynthesis is the process by which plants, algae, and many bacteria convert light energy into chemical energy stored in sugars. In plants, it occurs in chloroplasts, primarily within leaf cells. Chlorophyll pigments absorb light—especially in the blue and red wavelengths—and power a series of reactions that produce glucose and oxygen from carbon dioxide and water.
-A simplified overall equation is:
-6 CO₂ + 6 H₂O + light energy → C₆H₁₂O₆ + 6 O₂
-Light‑dependent reactions generate energy‑rich molecules (ATP and NADPH) and split water, releasing oxygen. The Calvin cycle then uses ATP and NADPH to fix CO₂ into three‑carbon molecules and ultimately glucose. Photosynthesis underpins most food webs and moderates Earth’s atmosphere by producing oxygen.
-
----
-SECTION 6 — “OZYMANDIAS” (1818) BY PERCY BYSSHE SHELLEY — PUBLIC DOMAIN
-I met a traveller from an antique land,
-Who said—“Two vast and trunkless legs of stone
-Stand in the desert. Near them, on the sand,
-Half sunk, a shattered visage lies, whose frown,
-And wrinkled lip, and sneer of cold command,
-Tell that its sculptor well those passions read
-Which yet survive, stamped on these lifeless things,
-The hand that mocked them, and the heart that fed;
-And on the pedestal, these words appear:
-My name is Ozymandias, King of Kings;
-Look on my Works, ye Mighty, and despair!
-Nothing beside remains. Round the decay
-Of that colossal Wreck, boundless and bare
-The lone and level sands stretch far away.”
-
----
-SECTION 7 — TIMELINE: MILESTONES IN COMPUTING
-• 1837 — Charles Babbage proposes the Analytical Engine, a general‑purpose mechanical computer (never completed).
-• 1843 — Ada Lovelace publishes notes describing algorithms for the Analytical Engine; she is often called the first computer programmer.
-• 1936 — Alan Turing formalizes the concept of computation with the Turing machine and the Entscheidungsproblem.
-• 1947 — The transistor is demonstrated at Bell Labs, enabling modern electronics.
-• 1971 — Intel releases the 4004 microprocessor.
-• 1981 — IBM launches the IBM PC, popularizing personal computing in business.
-• 1989 — Tim Berners‑Lee proposes the World Wide Web; the first website goes live in 1991.
-• 2007 — The first iPhone accelerates the shift to mobile computing.
-• 2012 — Deep learning breakthroughs (e.g., ImageNet) dramatically advance computer vision.
-• 2020s — Generative AI models enable text, image, audio, and code synthesis at scale.
-
+COMPANY OVERVIEW, MISSION & HISTORY
+Company Name: Port Said Container and Cargo Handling Company (PSCCHC) — شركة بورسعيد لتداول الحاويات والبضائع.
+Parent Organization: Subsidiary of the Holding Company for Land & Maritime Transport (الشركة القابضة للنقل البحري والبري), operating under the Egyptian Ministry of Transport.
+Establishment & Milestones: Established on July 31, 1984. Started container handling operations in 1988 with an initial volume of 25,479 TEU; container handling now accounts for 90% of company operations and income. Merged with Canal Stevedoring Co. in 1990 to oversee general cargo loading and discharging. Launched Egypt's first Dry Port in 10th of Ramadan City on November 14, 1996, providing door-to-door container and general cargo handling services.
+Mission: To be the preferred gateway hub for containerized cargo in the East Mediterranean region, providing best-in-class value-added services and facilities to shipping lines and landside customers.
+Vision: To provide efficient and reliable container handling services while maximizing the potential of its unique location at the mouth of the Suez Canal.
+Objectives: Achieve high container and cargo handling volumes at competitive tariffs in minimal time to increase revenues, support national income, and raise employee living standards.
+STRATEGIC LOCATION & COMPETITIVE ADVANTAGES
+Terminal Location: Located at Port Said West Port on the Mediterranean Sea at the northern entrance of the Suez Canal, specifically at the extension of Abbas Basin south of Port Said Port and west of the canal navigation course.
+Zero Deviation Angle: Ships calling at PSCCHC experience a 0-degree deviation angle from the Suez Canal route.
+Time & Cost Savings: According to international studies cited by PSCCHC, this location reduces handling costs by $2.50 per container, saves 3 to 24 hours of vessel waiting time, and translates into an additional savings of $2.50 to $20 per box compared to the nearest competing ports, allowing vessels to join the Suez Canal convoy without delay.
+Global Connectivity: Directly connected to over 50 ports and serves more than 100 countries across North & South Europe, the Mediterranean, and the Far East, supported by over 16 IT-connected sites across Port Said Port.
+TERMINAL STATISTICS & INFRASTRUCTURE
+Container Yard Area: 572,575 square meters.
+Terminal Annual Capacity: 830,000 TEU (with approximately 533,000 TEU handled annually in recent baseline figures).
+Terminal Storage Capacity: 40,930 TEU.
+LCL (Less than Container Load) Store: 13,000 square meters area with a capacity of 250 TEU.
+Handling Rate & Productivity: 28 boxes per hour per crane; quay productivity of 1,158 boxes per meter per year; equipped with 1 dedicated rail terminal.
+YARDS, STORAGE & EXPORT INCENTIVES
+Container Freight Station (CFS): Covers 325,000 square meters and handles transshipment box stacking at an annual pace near 800,000 TEU.
+Export Yard Program: Features an external 35,000-square-meter facility where staff use electric forklifts and metal shelving to pack Egyptian exports into boxes. Exporters receive free transport of empty containers to and from the yard, free handling equipment (excluding gantry cranes), and a 50% discount on handling and storage dues for Egyptian export and export reefer containers.
+Refrigerated (Reefer) Zone: Powers 1,450 electric cooling and freezing plugs/receptacles backed by standby emergency power generators and 24/7 temperature monitoring and maintenance crews. Export reefers also receive a 50% discount on storage and handling fees once the free period ends.
+CONVENTIONAL & BULK CARGO OPERATIONS
+Grain and General Freight: Experienced dockworkers load and unload bulk grains alongside general cargo, supported by a total bulk storage capacity of 85,000 tons.
+Vessel & Discharge Speeds: Berths accept vessels carrying 60,000 to 70,000 tons with drafts reaching 42 feet. Crews move 10,000 tons per day (rising to 12,000 tons per day when clients supply trucks) and operate three floating stevedoring units rated at 260 tons per hour discharging rate each.
+10TH OF RAMADAN INLAND DRY PORT
+Location & Purpose: Positioned 50 kilometers outside Cairo inside the 10th of Ramadan industrial hub, this 80,000-square-meter dry port was Egypt's first inland terminal, providing door-to-door container and general cargo handling.
+Capacity & Transit Links: Holds 6,000 TEU alongside a 2,000-square-meter LCL warehouse. Paved highways connect it directly to coastal ports, and the Cairo-Suez railway passes roughly 8 kilometers away.
+QUALITY & SAFETY CERTIFICATIONS
+International ISO Standards: PSCCHC maintains three active ISO certifications covering its maritime and terminal operations: ISO 9001:2015 for quality management, ISO 14001:2015 for environmental protection, and ISO 45001:2018 for occupational health and safety.
+DIGITAL SERVICES, PORTAL & PAYMENT SYSTEMS
+Online Tracking & Self-Service Tools: Visitors on the PSCCHC website (pscchc.com) and Customer Portal (pscchc.com) can check live berth schedules, trace individual containers, look up bookings or Bills of Lading (BOL), settle invoices online, and view interactive daily container terminal reports and performance analytics.
+E-Payment via Paymob: Integrated with the Paymob Payment Gateway to accept online payments via credit/debit cards, mobile wallets, and bank transfers.
+Accessibility & Tenders: The website includes a UserWay accessibility menu and publishes procurement notices issued through the Holding Company's central tender committee.
+Navis N4 Truck Pre-Booking System (Activated June 12, 2026): PSCCHC operates a mandatory truck pre-booking system via the Navis N4 Terminal Operating System. Customs brokers must submit a paper photocopy of the truck's license to the Customer Service desk at the Logistics Office in the external warehouse yard to link the truck data to the Bill of Lading (B/L) on the system before gate entry is permitted.
+Customs Inspection & Customer Complaints: PSCCHC maintains a dedicated customs inspection yard with full equipment and personnel to prevent import container congestion. Formal customer complaints (with container numbers attached) can be sent to ceo@pscchc.com, marketing@pscchc.com, or yard.gm@pscchc.com, or delivered in writing to the administrative headquarters.
+STRATEGIC EXPANSION & 2026-2027 DEVELOPMENT PLAN
+Port Said West Expansion Project: Construction of a new 478-meter quay with an 18-meter draft connected to the existing terminal to accommodate ultra-large container vessels (ULCVs) up to 24,000 TEU. Includes procurement of 4 new giant Ship-to-Shore (STS) cranes, construction of a dedicated power station, and rehabilitation of the existing 945-meter quay across three phases without interrupting ongoing terminal operations.
+FY 2026/2027 Financial & Investment Targets: Approved investment budget of EGP 3.240 billion in FY 2026/2027 (plus EGP 2.330 billion in FY 2027/2028 to complete STS crane payments). Target revenue/profit projection of EGP 2.650 billion across container handling, general cargo handling, and the 10th of Ramadan Dry Port.
+Yard & Infrastructure Upgrades: EGP 389.68 million contract with the Holding Company for Roads, Bridges, and Land Transport to rehabilitate warehouse and hazardous materials yards and redirect Azmi Street to connect the terminal directly with its external yard.
+Recent Partnerships & Media Updates: Highlights include training collaborations with the Port Training Institute, shipping line partnerships (including CMA CGM, Sealegend, and Transit Line), and ongoing upgrades to the petroleum berth and storage yards.
+LEADERSHIP, HEADQUARTERS & DEPARTMENT CONTACTS
+Board of Directors: Chairman Adm. Mohamed Mohamed El-Hussiny; Chairman & Managing Director (CEO) RAdm. Ahmed Abdel Khalek Badawy; Board Members Dr. May Shahelden Mohamed Elsayd, Dr. Amal Mostafa Asfour, Mr. Mohamed Hassan Abo Elsoud, Dr. Shehata El-Sayed Shehata, and Capt. Mohamed Ibrahim.
+Headquarters Address: Intersection of Mostafa Kamel & Azmy Street, Suez Canal Economic Zone Building (Port Said Port Authority Building), 6th & 7th Floors, Port Said, Egypt. P.O. Box: 1239 (BD Code: CRP/25-8BWPIC).
+General Contact & Operating Hours: Phone +2-066-3257779 / +2-066-3237151; Fax +2-066-3220419; General Email info@pscchc.com; Operating Hours 24 hours / 7 days a week.
+Direct Department Lines: Marketing at +2-066-3237151 (marketing@pscchc.com); Safety, Quality & Environment at +2-066-3221024 (hse@pscchc.com); Cargo Sector at +2-066-3225804 (cargo-sec@pscchc.com); Engineering Sector at +2-066-3207697 (eng-sec@pscchc.com); Financial Sector at +2-066-3214832 (Financial@pscchc.com).
+RECRUITMENT & VACANCY PROCEDURES
+Application & Screening (Announcements 2/2024 & 1/2025): Applicant screening results are queried online using the applicant's National ID. Appeals and grievances are submitted via hr@pscchc.com within one week of result announcements.
+Testing & Interviews: Technical and stage-one tests are held at the Port Training Institute at the Arab Academy for Science, Technology & Maritime Transport (AASTMT) in Port Fouad, requiring a EGP 500 test fee paid to National Bank of Egypt account 2153070723374400018. Stage-two interviews and tests take place at the Suez Canal Economic Zone building (6th floor).
